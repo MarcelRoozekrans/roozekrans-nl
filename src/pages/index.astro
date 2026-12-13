@@ -17,7 +17,7 @@ const latestPosts = (await getCollection('blog', ({ data }) => !data.draft))
 // must carry that field or it silently drops out of the total.
 // Downloads only ever grow, so the rounded-down floor cannot go stale. The package total is
 // rounded down to a multiple of 5 with a "+", like the GitHub profile README, so the two agree.
-// Last reconciled against nuget.org on 2026-12-06: 286 packages, 5,564,340
+// Last reconciled against nuget.org on 2026-12-13: 287 packages, 5,564,340
 // downloads across the MarcelRoozekrans and ZeroAlloc.NET profiles.
 const allProjects = await getCollection('projects');
 
